@@ -21,10 +21,10 @@ Starting from the previous equations the steps are
 
 $$
 \partial_t u'_i 
-+ u'_j \partial_j u'_i 
-+ u'_j \partial_j \langle u_i \rangle
-+ \langle u_j \rangle \partial_j u'_i
-- \partial_j \langle u_j u'_i \rangle 
++u'_j \partial_j u'_i 
++u'_j \partial_j \langle u_i \rangle
++\langle u_j \rangle \partial_j u'_i
+-\partial_j \langle u_j u'_i \rangle 
 = -\frac{1}{\rho_0} \partial_i p' + b'_i + \nu\partial_j\partial_j u'_i,
 $$
 
@@ -32,40 +32,39 @@ $$
 
 $$
 \partial_t k 
-+ u'_j \partial_j k
-+ u'_i u'_j \partial_j \langle u_i \rangle
-+ \langle u_j \rangle \partial_j k
-- u'_i \partial_j \langle u_j u'_i \rangle 
-= -\frac{1}{\rho_0} \partial_i (u'_i p') + u'_i b'_i 
-+ \nu\partial_j\partial_j k
-- \nu (\partial_j u'_i) (\partial_j u'_i),
++u'_j \partial_j k
++u'_i u'_j \partial_j \langle u_i \rangle
++\langle u_j \rangle \partial_j k
+-u'_i \partial_j \langle u_j u'_i \rangle 
+=-\frac{1}{\rho_0} \partial_i (u'_i p') + u'_i b'_i 
++\nu\partial_j\partial_j k
+-\nu (\partial_j u'_i) (\partial_j u'_i),
 $$
 
 5. Finally, average equation E3
 
 $$
 \partial_t \langle k \rangle 
-+ \partial_j \langle u'_j k \rangle 
-+ \langle u'_i u'_j \rangle \partial_j \langle u_i \rangle
-+ \langle u_j \rangle \partial_j \langle k \rangle 
-= -\frac{1}{\rho_0} \partial_i \langle u'_i p' \rangle 
-+ \langle u'_i b'_i \rangle 
-+ \nu\partial_j\partial_j \langle k \rangle 
-- \epsilon,
++\partial_j \langle u'_j k \rangle 
++\langle u'_i u'_j \rangle \partial_j \langle u_i \rangle
++\langle u_j \rangle \partial_j \langle k \rangle 
+=-\frac{1}{\rho_0} \partial_i \langle u'_i p' \rangle 
++\langle u'_i b'_i \rangle 
++\nu\partial_j\partial_j \langle k \rangle 
+-\epsilon,
 $$
 
 where $\epsilon = \nu (\partial_j u'_i) (\partial_j u'_i)$ is the pseudo viscous dissipation at the smallest scales of the flow. Rearranging the previous equation we have
 
 $$
 \partial_t \langle k \rangle 
-+ \langle u_j \rangle \partial_j \langle k \rangle 
-= 
-+ \langle u'_i b'_i \rangle 
-- \langle u'_i u'_j \rangle \partial_j \langle u_i \rangle
-- \partial_j \langle u'_j k \rangle 
++\langle u_j \rangle \partial_j \langle k \rangle 
+=+\langle u'_i b'_i \rangle 
+-\langle u'_i u'_j \rangle \partial_j \langle u_i \rangle
+-\partial_j \langle u'_j k \rangle 
 -\frac{1}{\rho_0} \partial_i \langle u'_i p' \rangle 
-+ \nu\partial_j\partial_j \langle k \rangle 
-- \epsilon,
++\nu\partial_j\partial_j \langle k \rangle 
+-\epsilon,
 $$
 
 The terms are, in order[^1]:
@@ -86,17 +85,16 @@ A more proper way to write things is (assuming incompressibility) rearranging th
 
 $$
 \partial_t \langle k \rangle 
-+ \langle u_j \rangle \partial_j \langle k \rangle 
-= 
-+ \langle u'_i b'_i \rangle 
-- \langle u'_i u'_j \rangle \partial_j \langle u_i \rangle
-- \partial_j \langle u'_j k \rangle 
++\langle u_j \rangle \partial_j \langle k \rangle 
+= +\langle u'_i b'_i \rangle 
+-\langle u'_i u'_j \rangle \partial_j \langle u_i \rangle
+-\partial_j \langle u'_j k \rangle 
 -\frac{1}{\rho_0} \partial_i \langle u'_i p' \rangle 
-+ 2\nu \partial_j \left( u'_i S'_{ij} \right)
-- \varepsilon,
++2\nu \partial_j \left( u'_i S'_{ij} \right)
+-\varepsilon,
 $$
 
-Where $\varepsilon = 2 \nu S'_{ij} S'_{ij}$ is the energy dissipation rate and $S_{ij} = 1/2\left(\partial_i u_j + \partial_j u_i\right)$ is the strain rate tensor .
+Where $\varepsilon = 2 \nu S_{ij}' S_{ij}'$ is the energy dissipation rate and $S_{ij} = 1/2\left(\partial_i u_j + \partial_j u_i\right)$ is the strain rate tensor .
 
 
 ### References
