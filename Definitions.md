@@ -26,7 +26,7 @@ $$
 Ro = \frac{\zeta_z}{f_0}
 $$
 
-##Coefficients:
+## Coefficients:
 
 - $\alpha = 2\times10^{-4}$ (1/K): Thermal expansion coefficient
 - $\beta = 8\times10^{-4}$ (1/ppt): Haline contraction coefficient
