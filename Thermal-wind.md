@@ -1,4 +1,4 @@
-Start from the [geostrophic balance](\General balances) and the [hydrostatic balance](\General balances).
+Start from [hydrostatic balance](https://github.com/tomchor/ocean_cheatsheet/wiki/General-balances#hytrostatic-balance).
 
 After differentiating the geostrophic balance equation with respect to $z$ we can write:
 
@@ -21,7 +21,9 @@ $$
 or, separating the components
 
 $$
-- f_0 \frac{\partial v_g}{\partial z} = - \frac{\partial b}{\partial x}\\
-+ f_0 \frac{\partial u_g}{\partial z} = - \frac{\partial b}{\partial y}
+\begin{aligned}
+-f_0 \frac{\partial v_g}{\partial z} = - \frac{\partial b}{\partial x}\\
++f_0 \frac{\partial u_g}{\partial z} = - \frac{\partial b}{\partial y}
+\end{aligned}
 $$
 
