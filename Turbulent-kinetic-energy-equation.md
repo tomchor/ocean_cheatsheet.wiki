@@ -12,12 +12,12 @@ $$
 \partial_t u_i + u_j \partial_j u_i = -\frac{1}{\rho_0} \partial_i p + b_i + \nu\partial_j\partial_j u_i,
 $$
 
-where the buoyancy $`b_i = g_i \theta/\theta_0`$ is generalized to allow for components in any direction (allowing for tilted coordinate systems). Note that Coriolis acceleration wasn't include because it cannot generate turbulent kinetic energy and therefore does not appear in the final equation (see Equation 4.3.1f of Stull[^1]).
+where the buoyancy $b_i = g_i \theta/\theta_0$ is generalized to allow for components in any direction (allowing for tilted coordinate systems). Note that Coriolis acceleration wasn't include because it cannot generate turbulent kinetic energy and therefore does not appear in the final equation (see Equation 4.3.1f of Stull[^1]).
 
 Starting from the previous equations the steps are
 1. Decompose every variable into a mean and a fluctuation to obtain equation E1.
 2. Apply the average operator on equation E1 to obtain equation E2
-3. Subtract E2 from E1, which should give us an equation for $`u_i'`$ as (assuming continuity for an incompressible fluid $`\partial_i u_i = 0`$):
+3. Subtract E2 from E1, which should give us an equation for $u_i'$ as (assuming continuity for an incompressible fluid $\partial_i u_i = 0$):
 
 $$
 \partial_t u'_i 
@@ -28,7 +28,7 @@ $$
 = -\frac{1}{\rho_0} \partial_i p' + b'_i + \nu\partial_j\partial_j u'_i,
 $$
 
-4. Multiply E2 by $`u'_i`$ to produce equation E3, which can be rearranged as (with $`k = u_i'^2/2`$):
+4. Multiply E2 by $u'_i$ to produce equation E3, which can be rearranged as (with $k = u_i'^2/2$):
 
 ```math
 \partial_t k 
@@ -53,7 +53,7 @@ $$
 + \nu\partial_j\partial_j \langle k \rangle 
 - \epsilon,
 ```
-where $`\epsilon = \nu (\partial_j u'_i) (\partial_j u'_i)`$ is the pseudo viscous dissipation at the smallest scales of the flow. Rearranging the previous equation we have
+where $\epsilon = \nu (\partial_j u'_i) (\partial_j u'_i)$ is the pseudo viscous dissipation at the smallest scales of the flow. Rearranging the previous equation we have
 
 ```math
 \partial_t \langle k \rangle 
@@ -95,7 +95,7 @@ A more proper way to write things is (assuming incompressibility) rearranging th
 - \varepsilon,
 ```
 
-Where $`\varepsilon = 2 \nu S'_{ij} S'_{ij}`$ is the energy dissipation rate and $`S_{ij} = 1/2\left(\partial_i u_j + \partial_j u_i\right)`$ is the strain rate tensor .
+Where $\varepsilon = 2 \nu S'_{ij} S'_{ij}$ is the energy dissipation rate and $S_{ij} = 1/2\left(\partial_i u_j + \partial_j u_i\right)$ is the strain rate tensor .
 
 
 ### References
