@@ -4,21 +4,21 @@ List of available pages can be found on the right side ->
 
 [General balances](https://github.com/tomchor/ocean_cheatsheet/wiki/General-balances)
 
-[Thermal wind](/Thermal wind)
+[Thermal wind](https://github.com/tomchor/ocean_cheatsheet/wiki/Thermal-wind)
 
-[Geostrophic momentum](/Geostrophic momentum)
+[Geostrophic momentum](https://github.com/tomchor/ocean_cheatsheet/wiki/Geostrophic-momentum)
 
-[Potential vorticity](/Potential vorticity)
+[Potential vorticity](https://github.com/tomchor/ocean_cheatsheet/wiki/Potential-vorticity)
 
 
 ## Governing equations
 
-[Turbulent kinetic energy equation](/Turbulent kinetic energy equation)
+[Turbulent kinetic energy equation](https://github.com/tomchor/ocean_cheatsheet/wiki/Turbulent-kinetic-energy-equation)
 
 
 ## Instabilities
 
-[Barotropic instability](/Barotropic instability)
+[Barotropic instability](https://github.com/tomchor/ocean_cheatsheet/wiki/Barotropic-instability)
 
-[Rotating flow instabilities](/Rotating flow instabilities)
+[Rotating flow instabilities](https://github.com/tomchor/ocean_cheatsheet/wiki/Rotating-flow-instabilities)
 
