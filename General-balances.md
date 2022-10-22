@@ -6,7 +6,7 @@ $$
 2 \vec\Omega \times \vec u_g = -\frac{1}{\rho_0} \vec\nabla p
 $$
 
-Considering only the vertical ($`z`$-aligned) component of Coriolis ($`2\vec\Omega = f_0 \hat{k}`$):
+Considering only the vertical ($z$-aligned) component of Coriolis ($2\vec\Omega = f_0 \hat{k}$):
 
 $$
 f_0 \hat{k}\times \vec u_g = -\frac{1}{\rho_0} \vec\nabla p

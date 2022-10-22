@@ -18,7 +18,7 @@ $$
 Ro = \frac{V}{f_0 L}
 $$
 
-where $`V`$ and $`L`$ are a velocity and a length scale, respectively.
+where $V$ and $L$ are a velocity and a length scale, respectively.
 
 Another more local way to measure it is by using the vertical component of the vorticity
 
@@ -28,9 +28,9 @@ $$
 
 ##Coefficients:
 
-- $`\alpha = 2\times10^{-4}`$ (1/K): Thermal expansion coefficient
-- $`\beta = 8\times10^{-4}`$ (1/ppt): Haline contraction coefficient
-- $`\nu = 8\times10^{-7}`$ (m<sup>2</sup>/2): Molecular diffusivity of water
+- $\alpha = 2\times10^{-4}$ (1/K): Thermal expansion coefficient
+- $\beta = 8\times10^{-4}$ (1/ppt): Haline contraction coefficient
+- $\nu = 8\times10^{-7}$ (m<sup>2</sup>/2): Molecular diffusivity of water
 
 
 ### Some references:

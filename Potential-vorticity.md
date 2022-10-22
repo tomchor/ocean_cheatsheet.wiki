@@ -1,17 +1,17 @@
 # General form
 
-The most general form is the Ertel potential vorticity $`q`$:
+The most general form is the Ertel potential vorticity $q$:
 
 $$
 q = \vec \omega \cdot \vec\nabla b
 $$
 
-where $`\vec\omega`$ is the absolute (planetary + relative) vorticity vector.
+where $\vec\omega$ is the absolute (planetary + relative) vorticity vector.
 
 
 # For flows in thermal wind equilibrium
 
-For thermal wind we can assume $`w=0`$. Separating the components of the previous equation we have
+For thermal wind we can assume $w=0$. Separating the components of the previous equation we have
 
 $$
 q = (f_0+\zeta) N^2 + \left[ -\frac{\partial v}{\partial z} \frac{\partial b}{\partial x} \right]
@@ -32,4 +32,4 @@ $$
 q = N^2 f_0 \left[1 + Ro - \frac{1}{Ri} \right]
 $$
 
-where $`Ro = \zeta/f_0`$ and $`Ri = N^2 / \left[  \left( \frac{\partial u}{\partial z} \right)^2 + \left( \frac{\partial v}{\partial z} \right)^2 \right] = f_0^2 N^2/M^4`$
+where $Ro = \zeta/f_0$ and $Ri = N^2 / \left[  \left( \frac{\partial u}{\partial z} \right)^2 + \left( \frac{\partial v}{\partial z} \right)^2 \right] = f_0^2 N^2/M^4$

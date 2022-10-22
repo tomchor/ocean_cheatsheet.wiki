@@ -1,6 +1,6 @@
 Start from the [geostrophic balance](\General balances) and the [hydrostatic balance](\General balances).
 
-After differentiating the geostrophic balance equation with respect to $`z`$ we can write:
+After differentiating the geostrophic balance equation with respect to $z$ we can write:
 
 $$
 \frac{\partial}{\partial z}\left[ 2 \vec\Omega \times \vec u_g \right] = \frac{g}{\rho_0} \nabla \rho

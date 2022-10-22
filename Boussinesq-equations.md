@@ -15,7 +15,7 @@ $$
 + \nu\partial_j\partial_j u_i,
 $$
 
-where $`\epsilon_{ijk}`$ is the [Levi-Civita symbol](https://en.wikipedia.org/wiki/Levi-Civita_symbol).
+where $\epsilon_{ijk}$ is the [Levi-Civita symbol](https://en.wikipedia.org/wiki/Levi-Civita_symbol).
 
 
 ### References
