@@ -2,7 +2,7 @@ List of available pages can be found on the right side ->
 
 ## Fundamentals
 
-[General balances](/General balances)
+[General balances](https://github.com/tomchor/ocean_cheatsheet/wiki/General-balances)
 
 [Thermal wind](/Thermal wind)
 
