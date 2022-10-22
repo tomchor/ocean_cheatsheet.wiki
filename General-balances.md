@@ -15,9 +15,11 @@ $$
 Or, separating the components:
 
 $$
-- f_0 v_g = -\frac{1}{\rho_0} \frac{\partial p}{\partial x}\\
-+ f_0 u_g = -\frac{1}{\rho_0} \frac{\partial p}{\partial y}
-##
+\begin{aligned} 
+-f_0 v_g &= -\frac{1}{\rho_0} \frac{\partial p}{\partial x} \\ 
++f_0 u_g &= -\frac{1}{\rho_0} \frac{\partial p}{\partial y} 
+\end{aligned}
+$$
 
 
 # Hytrostatic balance
