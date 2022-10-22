@@ -1,14 +1,17 @@
-Assuming that any variable can be separated into a mean and a turbulent fluctuation such as $`A = \langle A\rangle + A'`$ we can define the turbulent kinetic energy (TKE) of a flow as [^1]
-```math
+Assuming that any variable can be separated into a mean and a turbulent fluctuation such as $A = \langle A\rangle + A'$ we can define the turbulent kinetic energy (TKE) of a flow as [^1]
+
+$$
 k = \frac{1}{2}(u'^2 + v'^2 + w'^2) = \frac{1}{2} u'^2_i,
-```
+$$
+
 where in the rightmost side of the equation, [Einstein notation](https://en.wikipedia.org/wiki/Einstein_notation) was used.
 
 To derive an evolution equation for the TKE we start from the Navier-Stokes equation for a Boussinesq fluid:
 
-```math
+$$
 \partial_t u_i + u_j \partial_j u_i = -\frac{1}{\rho_0} \partial_i p + b_i + \nu\partial_j\partial_j u_i,
-```
+$$
+
 where the buoyancy $`b_i = g_i \theta/\theta_0`$ is generalized to allow for components in any direction (allowing for tilted coordinate systems). Note that Coriolis acceleration wasn't include because it cannot generate turbulent kinetic energy and therefore does not appear in the final equation (see Equation 4.3.1f of Stull[^1]).
 
 Starting from the previous equations the steps are
@@ -16,14 +19,14 @@ Starting from the previous equations the steps are
 2. Apply the average operator on equation E1 to obtain equation E2
 3. Subtract E2 from E1, which should give us an equation for $`u_i'`$ as (assuming continuity for an incompressible fluid $`\partial_i u_i = 0`$):
 
-```math
+$$
 \partial_t u'_i 
 + u'_j \partial_j u'_i 
 + u'_j \partial_j \langle u_i \rangle
 + \langle u_j \rangle \partial_j u'_i
 - \partial_j \langle u_j u'_i \rangle 
 = -\frac{1}{\rho_0} \partial_i p' + b'_i + \nu\partial_j\partial_j u'_i,
-```
+$$
 
 4. Multiply E2 by $`u'_i`$ to produce equation E3, which can be rearranged as (with $`k = u_i'^2/2`$):
 
