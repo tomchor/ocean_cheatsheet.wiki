@@ -14,8 +14,8 @@ where $\vec\omega$ is the absolute (planetary + relative) vorticity vector.
 For thermal wind we can assume $w=0$. Separating the components of the previous equation we have
 
 $$
-q = (f_0+\zeta) N^2 + \left[ -\frac{\partial v}{\partial z} \frac{\partial b}{\partial x} \right]
-+ \left[ \frac{\partial u}{\partial z} \frac{\partial b}{\partial y}
+q = (f_0+\zeta) N^2 + \left[ -\frac{\partial v}{\partial z} \frac{\partial b}{\partial x} \right] + 
+\left[ \frac{\partial u}{\partial z} \frac{\partial b}{\partial y}
 \right]
 $$
 
