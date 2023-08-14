@@ -24,7 +24,13 @@ $$
 
 # Hytrostatic balance
 
+Hydrostatic balance can be written as
+
 $$
-\frac{\partial p}{\partial z} = - \rho g
+\begin{aligned}
+\frac{\partial p}{\partial z} &= - \rho g \\
+\frac{1}{\rho_0} \frac{\partial p}{\partial z} &= b
+\end{aligned}
 $$
 
+where $b = - \rho g / \rho_0$ is the buoyancy.
