@@ -99,4 +99,5 @@ Where $\varepsilon = 2 \nu S_{ij}' S_{ij}'$ is the energy dissipation rate and $
 ### References
 
 [^1]: Stull (1997), An introduction to boundary layer meteorology, Sections 4.3 and 5.1
+
 [^2]: Pope (2013), Turbulent flows, Section 13.3.3
